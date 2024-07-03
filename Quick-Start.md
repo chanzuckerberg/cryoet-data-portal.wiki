@@ -1,6 +1,4 @@
-## Quick Start
-
-### Setup Node.js
+## Setup Node.js
 
 It's recommended you use NVM so you don't have to manage multiple Node.js versions yourself:
 
