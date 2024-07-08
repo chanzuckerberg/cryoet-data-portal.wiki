@@ -1,5 +1,5 @@
 - [Quick Start](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Quick-Start)
-- Project Structure
+- Frontend Infrastructure
 - Architecture
 - Data Fetching
 - Routing
