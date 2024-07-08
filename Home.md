@@ -1,4 +1,5 @@
 - [Quick Start](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Quick-Start)
+- Project Structure
 - Architecture
 - Data Fetching
 - Routing
