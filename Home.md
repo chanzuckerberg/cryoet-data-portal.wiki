@@ -2,7 +2,7 @@
 - [Styling](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Styling)
 - [Linting](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Linting)
 - Architecture
-- Data Fetching
+- [Data Fetching](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Data-Fetching)
 - Routing
 - State Management
 - Testing
