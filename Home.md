@@ -1,5 +1,6 @@
 - [Quick Start](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Quick-Start)
-- Frontend Infrastructure
+- [Styling](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Styling)
+- Linting
 - Architecture
 - Data Fetching
 - Routing
