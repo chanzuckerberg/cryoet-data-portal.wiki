@@ -1,5 +1,3 @@
-# Data Fetching
-
 ## GraphQL
 
 Data fetching for the frontend is facilitated entirely through GraphQL. The backend uses [Hasura](https://hasura.io/) to map a Postgres database into a GraphQL schema that the frontend can use to fetch data. The backend can be accessed from the following endpoints:
