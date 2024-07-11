@@ -1,5 +1,3 @@
-# Linting
-
 We use various tools together for our linting process. They all work together to
 ensure we write high quality code that matches our standards.
 
