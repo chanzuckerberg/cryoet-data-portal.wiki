@@ -1,6 +1,6 @@
 - [Quick Start](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Quick-Start)
 - [Styling](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Styling)
-- Linting
+- [Linting](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Linting)
 - Architecture
 - Data Fetching
 - Routing
