@@ -16,10 +16,10 @@ $ npx playwright test e2e/metadataDrawer.test.ts
 Test file structure
 ```
 - newFeature.test.ts
-- page-objects
+- pageObjects
   - newFeature
-    - new-feature-page.ts
-    - new-feature-aggregators.ts (optional)
+    - newFeaturePage.ts
+    - newFeatureAggregators.ts (optional)
     - types.ts
     - utils.ts
 ```
