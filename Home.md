@@ -5,6 +5,6 @@
 - [Data Fetching](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Data-Fetching)
 - Routing
 - State Management
-- Testing
+- [Testing](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Testing)
 - Feature Flagging
 - Release Process
