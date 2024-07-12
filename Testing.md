@@ -9,8 +9,8 @@ pnpm run e2e
 ```
 To run e2e tests in a specific file
 ```
-cd packages/data-portal
-npx playwright test e2e/metadataDrawer.test.ts
+$ cd packages/data-portal
+$ npx playwright test e2e/metadataDrawer.test.ts
 ```
 
 Test file structure
@@ -35,3 +35,16 @@ Test file structure
 `types.ts` - test-specific types
 
 `utils.ts` - contains helpers that are not specific to interacting with the page. For example, for fetching data.
+
+### Using hygen to create a new test suite
+We have a template defined with [hygen](https://www.hygen.io/docs/quick-start). Templates live in any _templates directory. Feel free to add more templates.
+
+To use
+```
+$ brew tap jondot/tap
+$ brew install hygen
+```
+To generate a new test suite in our project:
+```
+$ hygen e2e new testSuiteName
+```
