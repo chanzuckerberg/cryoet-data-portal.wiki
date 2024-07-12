@@ -1,4 +1,4 @@
-# Testing
+## E2E tests
 We are using playwright for end to end testing.
 
 
