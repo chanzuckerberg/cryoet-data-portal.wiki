@@ -3,7 +3,7 @@
 - [Linting](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Linting)
 - Architecture
 - [Data Fetching](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Data-Fetching)
-- Routing
+- [Routing](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Routing)
 - State Management
 - [Testing](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Testing)
 - Feature Flagging
