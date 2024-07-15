@@ -7,7 +7,7 @@ Data fetching for the frontend is facilitated entirely through GraphQL. The back
 
 We use [Apollo](https://www.apollographql.com/docs/react/) on the frontend to query data from our GraphQL backend, but we only use it on the server side to query the data and pass it to our components during server side rendering.
 
-The client is defined in the [apollo.server.ts](https://github.com/chanzuckerberg/cryoet-data-portal/blob/jeremy/upgrade-sds/frontend/packages/data-portal/app/apollo.server.ts) and can be imported within a [route file](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Routing) to query data:
+The client is defined in the [apollo.server.ts](https://github.com/chanzuckerberg/cryoet-data-portal/blob/main/frontend/packages/data-portal/app/apollo.server.ts) and can be imported within a [route file](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Routing) to query data:
 
 ```ts
 import { apolloClient } from 'app/apollo.server'
@@ -42,4 +42,4 @@ We also have [react-query](https://tanstack.com/query/latest/docs/framework/reac
 
 ### Examples
 
-- [useFileSize()](https://github.com/chanzuckerberg/cryoet-data-portal/blob/jeremy/upgrade-sds/frontend/packages/data-portal/app/hooks/useFileSize.ts)
+- [useFileSize()](https://github.com/chanzuckerberg/cryoet-data-portal/blob/main/frontend/packages/data-portal/app/hooks/useFileSize.ts)
