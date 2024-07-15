@@ -6,5 +6,5 @@
 - [Routing](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Routing)
 - State Management
 - [Testing](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Testing)
-- Feature Flagging
+- [Feature Flags](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Feature-Flags)
 - Release Process
