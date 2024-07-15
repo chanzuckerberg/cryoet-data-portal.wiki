@@ -1,6 +1,6 @@
 Feature flagging is a technique for enabling or disabling features within our code. Because we have daily releases to production, we need a way to be able to work on large features iteratively without delaying a release or using large PRs / feature branches. The solution is to hide our features behind a conditional based on the value of a feature flag. By doing this, we can iteratively work on a large feature via multiple PRs without impacting the existing flow of our UI until it's time to ship the feature to production.
 
-All feature flag utilities are stored within the [featureFlag.ts](https://github.com/chanzuckerberg/cryoet-data-portal/blob/jeremy/upgrade-sds/frontend/packages/data-portal/app/utils/featureFlags.ts) module. There are 5 key aspects of the feature flag module:
+All feature flag utilities are stored within the [featureFlag.ts](https://github.com/chanzuckerberg/cryoet-data-portal/blob/main/frontend/packages/data-portal/app/utils/featureFlags.ts) module. There are 5 key aspects of the feature flag module:
 
 1. Feature flag environment
 1. Feature flag key
