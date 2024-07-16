@@ -56,7 +56,7 @@ To use a CSS module, you'll need to:
 }
 ```
 
-This will also generate the following type definitions:
+This will also generate the following type definitions using the [typed-css-modules](https://www.npmjs.com/package/typed-css-modules) package:
 
 ```tsx
 // Example.module.css.d.ts
