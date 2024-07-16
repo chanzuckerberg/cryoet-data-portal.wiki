@@ -1,7 +1,6 @@
 - [Quick Start](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Quick-Start)
 - [Styling](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Styling)
 - [Linting](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Linting)
-- Architecture
 - [Internationalization](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Internationalization)
 - [Data Fetching](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Data-Fetching)
 - [Routing](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Routing)
