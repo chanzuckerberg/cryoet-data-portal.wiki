@@ -5,6 +5,8 @@ Data fetching for the frontend is facilitated entirely through GraphQL. The back
 - **Staging**: https://graphql-cryoet-api.cryoet.staging.si.czi.technology/v1/graphql
 - **Production**: https://graphql-cryoet-api.cryoet.prod.si.czi.technology/v1/graphql
 
+The URL the frontend used is defined using the `API_URL` environment variable, and should be set to either the staging or production URLs.
+
 We use [Apollo](https://www.apollographql.com/docs/react/) on the frontend to query data from our GraphQL backend, but we only use it on the server side to query the data and pass it to our components during server side rendering.
 
 The client is defined in the [apollo.server.ts](https://github.com/chanzuckerberg/cryoet-data-portal/blob/main/frontend/packages/data-portal/app/apollo.server.ts) and can be imported within a [route file](https://github.com/chanzuckerberg/cryoet-data-portal/wiki/Routing) to query data:
@@ -35,6 +37,10 @@ export function IndexContent() {
   // ...
 }
 ```
+
+### GraphQL Types Generation
+
+We use [graphql-codegen](https://the-guild.dev/graphql/codegen) for generating TypeScript types based on the GraphQL API defined in the `API_URL`. Types are automatically generated in `app/__generated__` and can be imported directly.
 
 ## React Query
 
