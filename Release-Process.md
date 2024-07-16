@@ -40,7 +40,7 @@ We currently support the following conventional commit prefixes:
 
 https://cryoetdataportal.czscience.com
 
-Deployments to production happen daily at 10am / 11am PST depending on daylight savings. For production deployments, there are several components that make up the entire process defined in [prod-deploy.yml](https://github.com/chanzuckerberg/cryoet-data-portal/blob/main/.github/workflows/prod-deploy.yml)
+Deployments to production happen daily at 10am / 11am PST depending on daylight savings. Prior to a deployment, make sure that release PR is approved before the deployment workflow starts. For production deployments, there are several components that make up the entire process defined in [prod-deploy.yml](https://github.com/chanzuckerberg/cryoet-data-portal/blob/main/.github/workflows/prod-deploy.yml):
 
 1. Run staging E2E tests
 1. Merge release PR
