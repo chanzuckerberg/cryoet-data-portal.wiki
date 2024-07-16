@@ -1,6 +1,4 @@
-# Release Process
-
-WeWe currently have two environments that have automated deployments: staging and production. Staging deployments happen for every PR and production deployments happen every day. This page is a quick overview of how our release process works. For more info, take a look at the [CryoET Data Portal Release Process document](https://docs.google.com/document/d/1CWNj2DtJ1QgFoQQ5XMzDseRKHvcpRDnIa2mUtI83P-0/edit#heading=h.ai5xa4ryjus9).
+We currently have two environments that have automated deployments: staging and production. Staging deployments happen for every PR and production deployments happen every day. This page is a quick overview of how our release process works. For more info, take a look at the [CryoET Data Portal Release Process document](https://docs.google.com/document/d/1CWNj2DtJ1QgFoQQ5XMzDseRKHvcpRDnIa2mUtI83P-0/edit#heading=h.ai5xa4ryjus9).
 
 ## Staging
 
