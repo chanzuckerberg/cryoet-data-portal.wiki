@@ -19,18 +19,18 @@ Test file structure
 - pageObjects
   - newFeature
     - newFeaturePage.ts
-    - newFeatureAggregators.ts (optional)
+    - newFeatureActor.ts (optional)
     - types.ts
     - utils.ts
 ```
 
 `newFeature.test.ts` - this is where the test cases live. Each test should be easy to read.
 
-`page-objects` - this directory contains all of the helpers related to each set of tests.
+`pageObjects` - this directory contains all of the helpers related to each set of tests.
 
-`new-feature-page.ts` - this is a page object that contains all of the steps of a test that interact with the page.
+`newFeaturePage.ts` - this is a page object that contains all of the steps of a test that interact with the page.
 
-`new-feature-aggregators.ts` (optional) - this file contains helper functions that have multiple steps. Adding this layer allows the tests to stay readable. It removes duplication that is not relevant for someone reading the test file.
+`newFeatureActor.ts` (optional) - this file contains helper functions that have multiple steps. These steps can include both interactions with the page, using methods from `newFeaturePage.ts`, and data fetching, using functions from `utils.ts`. Adding this layer allows the tests to stay readable. It removes duplication that is not relevant for someone reading the test file.
 
 `types.ts` - test-specific types
 
