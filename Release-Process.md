@@ -10,11 +10,11 @@ Key domain mappings
 * argus - https://famous-redfish.staging-cryoet.staging.czi.team/
 * primary - https://frontend.cryoet.staging.si.czi.technology/
 
-Deployments to staging happen for every PR that is merged into `main`. This is beneficial because it allows us to test new features in a production-like environment before it hits production. The staging deployment workflow is defined in [argus-stack-staging-upsert.yaml](https://github.com/chanzuckerberg/cryoet-data-portal/blob/main/.github/workflows/argus-stack-staging-upsert.yaml).After staging has been deployed, our E2E test suite will run to verify that everything is still working correctly.
+Deployments to staging happen automatically for every PR that has been merged into `main`. This is beneficial because it allows us to test new features in a production-like environment before it hits production. The staging deployment workflow is defined in [argus-stack-staging-upsert.yaml](https://github.com/chanzuckerberg/cryoet-data-portal/blob/main/.github/workflows/argus-stack-staging-upsert.yaml). After staging has been deployed, our E2E test suite will run to verify that everything is still working correctly.
 
 ### Release PR
 
-Every PR merged into `main` also kicks off the [release notes workflow](https://github.com/chanzuckerberg/cryoet-data-portal/blob/main/.github/workflows/release-please.yml). This job uses [release-please](https://github.com/googleapis/release-please) to automatically create a release PR that does several things:
+Every PR merged into `main` also kicks off the [release please workflow](https://github.com/chanzuckerberg/cryoet-data-portal/blob/main/.github/workflows/release-please.yml). This job uses [release-please](https://github.com/googleapis/release-please) to automatically create a release PR that does several things:
 
 1. Bumps the version in `frontend/package.json`
 1. Bumps the version in `release-please.manifest.json`
@@ -47,11 +47,11 @@ Key domain mappings
 * argus - https://genuine-sloth.prod-cryoet.prod.czi.team/
 * primary - https://cryoetdataportal.czscience.com/
 
-Deployments to production happen on demand upon merge of the Release PR. Prior to a deployment, make sure that release PR is approved before the deployment workflow starts. For production deployments, there are several components that make up the entire process defined in [argus-stack-prod-upsert.yaml](https://github.com/chanzuckerberg/cryoet-data-portal/blob/main/.github/workflows/argus-stack-prod-upsert.yaml):
+Deployments to production happen on demand upon merge of the Release PR. Prior to a deployment, make sure that the Release PR is approved before the deployment workflow starts. For production deployments, there are several components that make up the entire process defined in [argus-stack-prod-upsert.yaml](https://github.com/chanzuckerberg/cryoet-data-portal/blob/main/.github/workflows/argus-stack-prod-upsert.yaml):
 
 1. Deploys to production
 1. Run prod E2E tests
 1. Notify #proj-sci-cryoet-data-portal on slack if deployment succeeded or failed
 
 ### Rdev
-To spin up an rdev (remote dev) environment on your PR, add stack label to trigger rdev creation - that will add an argus generated url that you will be able to use/share for preview for the lifespan of the PR and will be gone once the PR has been merged in.
+To spin up an `rdev` (remote dev) environment on your PR, add stack label to trigger rdev creation - that will add an argus generated url that you will be able to use/share for preview for the lifespan of the PR and will be gone once the PR has been merged in.
