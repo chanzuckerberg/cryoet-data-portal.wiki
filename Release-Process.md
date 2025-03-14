@@ -53,5 +53,5 @@ Deployments to production happen on demand upon merge of the Release PR. Prior t
 1. Run prod E2E tests
 1. Notify #proj-sci-cryoet-data-portal on slack if deployment succeeded or failed
 
-### Rdev
+## Rdev
 To spin up an `rdev` (remote dev) environment on your PR, add stack label to trigger rdev creation - that will add an argus generated url that you will be able to use/share for preview for the lifespan of the PR and will be gone once the PR has been merged in.
