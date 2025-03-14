@@ -7,8 +7,8 @@ The `cryoet-data-portal` repo is now running on [Argus](https://chanzuckerberg.g
 
 Key domain mappings
 
-argus - https://famous-redfish.staging-cryoet.staging.czi.team/
-primary - https://frontend.cryoet.staging.si.czi.technology/
+* argus - https://famous-redfish.staging-cryoet.staging.czi.team/
+* primary - https://frontend.cryoet.staging.si.czi.technology/
 
 Deployments to staging happen for every PR that is merged into `main`. This is beneficial because it allows us to test new features in a production-like environment before it hits production. The staging deployment workflow is defined in [argus-stack-staging-upsert.yaml](https://github.com/chanzuckerberg/cryoet-data-portal/blob/main/.github/workflows/argus-stack-staging-upsert.yaml).After staging has been deployed, our E2E test suite will run to verify that everything is still working correctly.
 
@@ -44,8 +44,8 @@ We currently support the following conventional commit prefixes:
 
 Key domain mappings
 
-argus - https://genuine-sloth.prod-cryoet.prod.czi.team/
-primary - https://cryoetdataportal.czscience.com/
+* argus - https://genuine-sloth.prod-cryoet.prod.czi.team/
+* primary - https://cryoetdataportal.czscience.com/
 
 Deployments to production happen on demand upon merge of the Release PR. Prior to a deployment, make sure that release PR is approved before the deployment workflow starts. For production deployments, there are several components that make up the entire process defined in [argus-stack-prod-upsert.yaml](https://github.com/chanzuckerberg/cryoet-data-portal/blob/main/.github/workflows/argus-stack-prod-upsert.yaml):
 
