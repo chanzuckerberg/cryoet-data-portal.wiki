@@ -1,4 +1,4 @@
-We currently have two environments that have automated deployments: staging and production. Staging deployments happen for once a PR has been merged in to `main` and production deployments happen once a release PR has been merged in. This page is a quick overview of how our release process works. For more info, take a look at the [CryoET Data Portal Release Process document](https://docs.google.com/document/d/1CWNj2DtJ1QgFoQQ5XMzDseRKHvcpRDnIa2mUtI83P-0/edit#heading=h.ai5xa4ryjus9).
+We currently have two environments that have automated deployments: staging and production. Staging deployments happen once a PR has been merged in to `main` and production deployments happen once a Release PR has been merged in. This page is a quick overview of how our release process works. For more info, take a look at the [CryoET Data Portal Release Process document](https://docs.google.com/document/d/1CWNj2DtJ1QgFoQQ5XMzDseRKHvcpRDnIa2mUtI83P-0/edit#heading=h.ai5xa4ryjus9).
 
 The `cryoet-data-portal` repo is now running on [Argus](https://chanzuckerberg.github.io/argus/)
 
